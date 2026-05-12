@@ -1,0 +1,32 @@
+{
+  "pages": [
+    "pages/promo/index",
+    "pages/index/index",
+    "pages/login/login",
+    "pages/register/register",
+    "pages/bind/bind",
+    "pages/users/list/list",
+    "pages/users/add/add",
+    "pages/users/detail/detail",
+    "pages/schedule/index/index",
+    "pages/schedule/create/create",
+    "pages/schedule/detail/detail",
+    "pages/approval/list/list",
+    "pages/campus-tour/index",
+    "pages/course-intro/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#3B82F6",
+    "navigationBarTitleText": "课程系统",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#F5F6F8"
+  },
+  "usingComponents": {
+    "custom-navbar": "/components/custom-navbar/custom-navbar"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "cloud": true,
+  "lazyCodeLoading": "requiredComponents"
+}
